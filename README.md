@@ -1,5 +1,3 @@
-[![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/github/plus3it/netbanner-formula?branch=master&svg=true)](https://ci.appveyor.com/project/plus3it/netbanner-formula)
-
 # netbanner-formula
 
 This salt formula will install and configure Microsoft Netbanner. Local Group
@@ -58,10 +56,10 @@ netbanner:
     network_label: 'purplenetwork'
 
     custom_network_labels:
-    purplenetwork:
-      CustomBackgroundColor: '8'
-      CustomDisplayText: 'This is a purple network banner'
-      CustomForeColor: '2'
+      purplenetwork:
+        CustomBackgroundColor: '8'
+        CustomDisplayText: 'This is a purple network banner'
+        CustomForeColor: '2'
 ```
 
 ### `netbanner:lookup:version`
@@ -88,9 +86,8 @@ common. The `network_label` label and associated settings must be defined in
 ### `netbanner:lookup:custom_network_labels`:
 
 Additional network labels may be created with the `custom_network_labels`
-dictionary in the netbanner pillar. Custom labels will be merged with the
-default labels above. Custom labels are defined in a YAML dictionary and
-require three settings:
+dictionary in the netbanner pillar. The formula has no built-in labels. Custom
+labels are defined in a YAML dictionary and require three settings:
 
 - `CustomBackgroundColor`
 - `CustomDisplayText`
