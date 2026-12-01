@@ -52,8 +52,8 @@ configuration would look something like this:
 netbanner:
   lookup:
     version: '2.1.161'
-    admx_source: 'salt://netbanner/netbannerfiles/netbanner.admx'
-    adml_source: 'salt://netbanner/netbannerfiles/netbanner.adml'
+    admx_source: 'salt://netbanner/netbannerfiles/NetBanner.admx'
+    adml_source: 'salt://netbanner/netbannerfiles/NetBanner.adml'
 
     network_label: 'purplenetwork'
 
@@ -73,8 +73,8 @@ versions of Netbanner include:
 - 2.1.161
 
 ### `netbanner:lookup:admx_source` and `netbanner:lookup:adml_source`
-`admx_source` and `adml_source` must be a location where the netbanner.admx
-and netbanner.adml files are available to the salt file system. These files
+`admx_source` and `adml_source` must be a location where the NetBanner.admx
+and NetBanner.adml files are available to the salt file system. These files
 are distributed with this formula, so it is expected that the default path
 will work for most use cases.
 
