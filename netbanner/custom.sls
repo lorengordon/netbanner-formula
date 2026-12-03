@@ -3,8 +3,8 @@
 # This sls file will apply a Netbanner configuration to the system. Netbanner
 # will be installed if it is not already, via the 'include' statement. The
 # Netbanner configuration is read from map.jinja, which supports customization
-# via pillar. This sls file does not restart the 'Netbanner' process, so a
-# change may need a logoff or a process restart to take effect.
+# via pillar. This sls file does not restart the 'Netbanner' process. To
+# apply configuration changes, log off or restart the process.
 
 include:
   - netbanner
